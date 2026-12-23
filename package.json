@@ -1,0 +1,11 @@
+{
+  "name": "pdf-diff-test",
+  "private": true,
+  "scripts": {
+    "clean:test": "node scripts/fixtures.mjs clean test",
+    "create:test": "node scripts/fixtures.mjs create test",
+    "clean": "node scripts/fixtures.mjs clean",
+    "cleam": "node scripts/fixtures.mjs clean",
+    "create": "node scripts/fixtures.mjs create"
+  }
+}
